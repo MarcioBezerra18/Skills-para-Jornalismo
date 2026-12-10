@@ -4,7 +4,31 @@
 
 [English Version (EN)](README.en.md)
 
-Central de roteamento para o trabalho jornalístico em português do Brasil. Em vez de funcionar como um "gerador de matérias", o plugin organiza **12 guias de trabalho em cinco fases** e decide qual guia usar em cada etapa do fluxo editorial.
+**Pare de pedir para a IA "escrever uma matéria" e receber texto genérico, sem fonte e cheio de alucinações.**
+
+O **Jornalismo e Redação** transforma o Claude em um **assistente editorial de alta precisão**, desenhado especificamente para a rotina das redações em português do Brasil. Em vez de um gerador automático de textos, ele funciona como uma **central inteligente de roteamento** que organiza **12 guias especializados em 5 fases** — acionando apenas a metodologia certa para cada etapa da sua apuração.
+
+## Por que usar este plugin na sua redação?
+
+- **Rigor jornalístico acima de tudo:** nada de inventar números, fontes ou declarações. Se não há fonte primária confirmada, o sistema sinaliza *"não verificado"* e aponta exatamente o que falta apurar.
+- **Encadeamento real de redação:** uma pauta não termina no título. O plugin conecta etapas automaticamente — do Diário Oficial ao Portal da Transparência, daí para um pedido de LAI, checagem de fontes, título e checklist final de publicação.
+- **Zero desperdício de contexto:** em vez de carregar regras genéricas de uma vez, ele lê apenas o guia necessário para a tarefa do momento, entregando fichas, tabelas, minutas e relatórios prontos para colar no seu CMS.
+- **A cara do seu veículo:** configure uma única vez o arquivo [`contexto-do-veiculo.md`](contexto-do-veiculo.md) e o plugin passa a respeitar os limites de caracteres, uso de aspas, política de correção e diretrizes de IA da sua redação.
+
+## As 5 Fases do Fluxo Editorial (12 Guias)
+
+1. **Apuração:** Diário Oficial, Pedido de LAI e Transcrição de entrevista.
+2. **Dados:** Portais de transparência, Dados do IBGE e Dados eleitorais (TSE).
+3. **Verificação:** Verificação de claim, Verificação de fonte e Verificação de imagem.
+4. **Redação:** Título e linha fina e Tradução editorial.
+5. **Ética e publicação:** Checklist de publicação (LGPD, direito de resposta, fonte protegida e transparência no uso de IA).
+
+## Comece em menos de 2 minutos
+
+- **claude.ai / Cowork:** acesse **Customize > Plugins** e envie o arquivo [`jornalismo-redacao.skill`](jornalismo-redacao.skill) (ou adicione via marketplace).
+- **Claude Code:** adicione o marketplace `MarcioBezerra18/Skills-para-Jornalismo` e instale o plugin `jornalismo-redacao`.
+
+Passo a passo completo em [`docs/como-instalar.md`](docs/como-instalar.md).
 
 ## Estrutura do Repositório
 
@@ -15,22 +39,6 @@ Central de roteamento para o trabalho jornalístico em português do Brasil. Em 
 - [`docs/guia-de-uso.pdf`](docs/guia-de-uso.pdf) — Versão em PDF do guia de uso.
 - [`docs/como-instalar.md`](docs/como-instalar.md) — Passo a passo para instalar o plugin no claude.ai, Cowork e Claude Code.
 - [`LICENSE`](LICENSE) — Licença MIT do projeto.
-
-## As 5 Fases e os 12 Guias
-
-1. **Apuração:** Diário Oficial, Pedido de LAI, Transcrição de entrevista.
-2. **Dados:** Portais de transparência, Dados do IBGE, Dados eleitorais (TSE).
-3. **Verificação:** Verificação de claim, Verificação de fonte, Verificação de imagem.
-4. **Redação:** Título e linha fina, Tradução editorial.
-5. **Ética e publicação:** Checklist de publicação (LGPD, direito de resposta, fonte protegida, uso de IA declarado).
-
-## Como Instalar
-
-Consulte o guia detalhado em [`docs/como-instalar.md`](docs/como-instalar.md).
-
-Resumo rápido:
-- **claude.ai / Cowork:** Acesse **Customize > Plugins** e envie o arquivo `jornalismo-redacao.skill` (ou adicione via marketplace).
-- **Claude Code:** Adicione o marketplace e instale o plugin `jornalismo-redacao`.
 
 ## Licença
 

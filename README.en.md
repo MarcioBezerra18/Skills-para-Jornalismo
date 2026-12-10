@@ -20,7 +20,7 @@
 1. **Reporting:** Official Gazette (*Diário Oficial*), FOIA/LAI Request, and Interview Transcription.
 2. **Data:** Transparency Portals, IBGE Data, and Electoral Data (TSE).
 3. **Verification:** Claim Verification, Source Verification, and Image Verification.
-4. **Writing:** Headline & Standfirst (*Título e linha fina*) and Editorial Translation.
+4. **Writing:** Headline & Standfirst (*Título e linha fina*), Editorial Translation, and **SEO, GEO & AEO** (optimization for search engines, generative AI, and answer engines).
 5. **Ethics & Publishing:** Publication Checklist (LGPD, right of reply, protected sources, and AI transparency).
 
 ## Get Started in Under 2 Minutes

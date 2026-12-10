@@ -7,9 +7,12 @@ Central de roteamento para o trabalho jornalístico em português do Brasil. Em 
 ## Estrutura do Repositório
 
 - [`jornalismo-redacao.skill`](jornalismo-redacao.skill) — Arquivo do plugin pronto para instalação no Claude.
+- [`skills/`](skills/) — Os 12 guias em Markdown organizados por fase editorial.
+- [`contexto-do-veiculo.md`](contexto-do-veiculo.md) — Modelo de configuração para as regras da sua redação.
 - [`docs/guia-de-uso.md`](docs/guia-de-uso.md) — Guia completo de uso, fases, encadeamentos e regras editoriais.
 - [`docs/guia-de-uso.pdf`](docs/guia-de-uso.pdf) — Versão em PDF do guia de uso.
 - [`docs/como-instalar.md`](docs/como-instalar.md) — Passo a passo para instalar o plugin no claude.ai, Cowork e Claude Code.
+- [`LICENSE`](LICENSE) — Licença MIT do projeto.
 
 ## As 5 Fases e os 12 Guias
 

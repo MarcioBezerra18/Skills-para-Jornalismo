@@ -2,6 +2,8 @@
 
 > **Desenvolvido pelo jornalista e estudante de Engenharia de IA, Marcio Bezerra.**
 
+[English Version (EN)](README.en.md)
+
 Central de roteamento para o trabalho jornalístico em português do Brasil. Em vez de funcionar como um "gerador de matérias", o plugin organiza **12 guias de trabalho em cinco fases** e decide qual guia usar em cada etapa do fluxo editorial.
 
 ## Estrutura do Repositório

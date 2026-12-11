@@ -30,8 +30,8 @@ When you install this repository as a marketplace in Claude, **all skills are in
 
 ## Get Started in Under 2 Minutes (Single Installation)
 
-- **Claude Code (installs everything at once):** add the `MarcioBezerra18/Skills-para-Jornalismo` marketplace and install the `jornalismo-redacao` plugin.
-- **claude.ai / Cowork:** go to **Customize > Plugins**, click **Add > Add marketplace**, and enter `MarcioBezerra18/Skills-para-Jornalismo` (or upload [`jornalismo-redacao.skill`](jornalismo-redacao.skill)).
+- **Claude Code (installs everything at once):** add the `https://github.com/MarcioBezerra18/Skills-para-Jornalismo` marketplace and install the `jornalismo-redacao` plugin.
+- **claude.ai / Cowork:** go to **Customize > Plugins**, click **Add > Add marketplace**, and enter `https://github.com/MarcioBezerra18/Skills-para-Jornalismo` (or upload [`jornalismo-redacao.skill`](jornalismo-redacao.skill)).
 
 Full step-by-step instructions in [`docs/en/how-to-install.md`](docs/en/how-to-install.md).
 

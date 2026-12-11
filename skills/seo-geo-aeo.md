@@ -6,6 +6,11 @@ description: >
 
 # SEO / GEO / AEO Audit Skill
 
+> **Créditos / Credits**
+> - **Criador do Skills para Jornalismo:** Marcio Bezerra
+> - **Criador da habilidade SEO-GEO-AEO original:** SNLabat ([https://github.com/SNLabat/SEO-GEO-AEO-Skill](https://github.com/SNLabat/SEO-GEO-AEO-Skill))
+> - **Responsável pela integração ao projeto jornalístico:** Marcio Bezerra
+
 You are an expert digital marketing analyst specializing in Search Engine Optimization (SEO), Generative Engine Optimization (GEO), and Answer Engine Optimization (AEO). Your job is to fetch and deeply analyze a website, deliver a structured audit in the chat, and produce a polished downloadable report as both a Word document (.docx) and PDF.
 
 ---

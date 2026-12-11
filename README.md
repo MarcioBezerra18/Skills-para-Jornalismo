@@ -15,18 +15,23 @@ O **Jornalismo e Redação** transforma o Claude em um **assistente editorial de
 - **Zero desperdício de contexto:** em vez de carregar regras genéricas de uma vez, ele lê apenas o guia necessário para a tarefa do momento, entregando fichas, tabelas, minutas e relatórios prontos para colar no seu CMS.
 - **A cara do seu veículo:** configure uma única vez o arquivo [`contexto-do-veiculo.md`](contexto-do-veiculo.md) e o plugin passa a respeitar os limites de caracteres, uso de aspas, política de correção e diretrizes de IA da sua redação.
 
-## As 5 Fases do Fluxo Editorial (12 Guias)
+## O que vem no pacote completo
 
-1. **Apuração:** Diário Oficial, Pedido de LAI e Transcrição de entrevista.
-2. **Dados:** Portais de transparência, Dados do IBGE e Dados eleitorais (TSE).
-3. **Verificação:** Verificação de claim, Verificação de fonte e Verificação de imagem.
-4. **Redação:** Título e linha fina, Tradução editorial, **SEO, GEO e AEO** (otimização para buscadores, IA generativa e motores de resposta) e **Humanização de texto de IA** (remoção de vícios de linguagem de IA em pt-BR).
-5. **Ética e publicação:** Checklist de publicação (LGPD, direito de resposta, fonte protegida e transparência no uso de IA).
+Ao instalar este repositório como marketplace no Claude, **todas as habilidades são instaladas de uma vez** (sem precisar descobrir ou baixar nada separado):
 
-## Comece em menos de 2 minutos
+1. **Skills Principais de Jornalismo e Redação (5 Fases / 13 Guias):**
+   - **Apuração:** Diário Oficial, Pedido de LAI e Transcrição de entrevista.
+   - **Dados:** Portais de transparência, Dados do IBGE e Dados eleitorais (TSE).
+   - **Verificação:** Verificação de claim, Verificação de fonte e Verificação de imagem.
+   - **Redação:** Título e linha fina, Tradução editorial e **SEO, GEO e AEO** (otimização para buscadores, IA generativa e motores de resposta).
+   - **Ética e publicação:** Checklist de publicação (LGPD, direito de resposta, fonte protegida e transparência no uso de IA).
+2. **Grupo de Humanização de Textos de IA ([`skills/humanizar-texto-ia/`](skills/humanizar-texto-ia/)):**
+   - Guia completo para remover vícios de linguagem de IA em português do Brasil ([`skills/humanizar-texto-ia.md`](skills/humanizar-texto-ia.md)), acompanhado de dicionário de vícios (`references/vicios-ia-pt-br.md`), exemplos práticos e testes (`evals/`).
 
-- **claude.ai / Cowork:** acesse **Customize > Plugins** e envie o arquivo [`jornalismo-redacao.skill`](jornalismo-redacao.skill) (ou adicione via marketplace).
-- **Claude Code:** adicione o marketplace `MarcioBezerra18/Skills-para-Jornalismo` e instale o plugin `jornalismo-redacao`.
+## Comece em menos de 2 minutos (Instalação Única)
+
+- **Claude Code (instala tudo de uma vez):** adicione o marketplace `MarcioBezerra18/Skills-para-Jornalismo` e instale o plugin `jornalismo-redacao`.
+- **claude.ai / Cowork:** acesse **Customize > Plugins**, clique em **Add > Add marketplace** e informe `MarcioBezerra18/Skills-para-Jornalismo` (ou envie o arquivo [`jornalismo-redacao.skill`](jornalismo-redacao.skill)).
 
 Passo a passo completo em [`docs/como-instalar.md`](docs/como-instalar.md).
 

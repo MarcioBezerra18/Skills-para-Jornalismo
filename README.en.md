@@ -15,18 +15,23 @@
 - **Zero wasted context:** instead of loading generic rules all at once, it reads only the guide required for the current task, delivering briefs, tables, drafts, and reports ready to paste into your CMS.
 - **Tailored to your outlet:** configure [`docs/en/outlet-context.md`](docs/en/outlet-context.md) once, and the plugin automatically respects your character limits, quotation rules, correction policy, and AI guidelines.
 
-## The 5 Editorial Workflow Phases (12 Guides)
+## What's Included in the Complete Package
 
-1. **Reporting:** Official Gazette (*Diário Oficial*), FOIA/LAI Request, and Interview Transcription.
-2. **Data:** Transparency Portals, IBGE Data, and Electoral Data (TSE).
-3. **Verification:** Claim Verification, Source Verification, and Image Verification.
-4. **Writing:** Headline & Standfirst (*Título e linha fina*), Editorial Translation, **SEO, GEO & AEO** (optimization for search engines, generative AI, and answer engines), and **AI Text Humanization** (removing AI writing tics in pt-BR).
-5. **Ethics & Publishing:** Publication Checklist (LGPD, right of reply, protected sources, and AI transparency).
+When you install this repository as a marketplace in Claude, **all skills are installed at once** (no need to hunt for or download anything separately):
 
-## Get Started in Under 2 Minutes
+1. **Core Journalism & Newsroom Skills (5 Phases / 13 Guides):**
+   - **Reporting:** Official Gazette (*Diário Oficial*), FOIA/LAI Request, and Interview Transcription.
+   - **Data:** Transparency Portals, IBGE Data, and Electoral Data (TSE).
+   - **Verification:** Claim Verification, Source Verification, and Image Verification.
+   - **Writing:** Headline & Standfirst (*Título e linha fina*), Editorial Translation, and **SEO, GEO & AEO** (optimization for search engines, generative AI, and answer engines).
+   - **Ethics & Publishing:** Publication Checklist (LGPD, right of reply, protected sources, and AI transparency).
+2. **AI Text Humanization Suite ([`skills/humanizar-texto-ia/`](skills/humanizar-texto-ia/)):**
+   - Complete guide to removing AI writing tics in Brazilian Portuguese ([`skills/humanizar-texto-ia.md`](skills/humanizar-texto-ia.md)), complete with an AI-tics dictionary (`references/vicios-ia-pt-br.md`), practical examples, and evals (`evals/`).
 
-- **claude.ai / Cowork:** go to **Customize > Plugins** and upload [`jornalismo-redacao.skill`](jornalismo-redacao.skill) (or add via marketplace).
-- **Claude Code:** add the `MarcioBezerra18/Skills-para-Jornalismo` marketplace and install the `jornalismo-redacao` plugin.
+## Get Started in Under 2 Minutes (Single Installation)
+
+- **Claude Code (installs everything at once):** add the `MarcioBezerra18/Skills-para-Jornalismo` marketplace and install the `jornalismo-redacao` plugin.
+- **claude.ai / Cowork:** go to **Customize > Plugins**, click **Add > Add marketplace**, and enter `MarcioBezerra18/Skills-para-Jornalismo` (or upload [`jornalismo-redacao.skill`](jornalismo-redacao.skill)).
 
 Full step-by-step instructions in [`docs/en/how-to-install.md`](docs/en/how-to-install.md).
 

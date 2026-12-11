@@ -45,6 +45,8 @@ Full step-by-step instructions in [`docs/en/how-to-install.md`](docs/en/how-to-i
 - [`docs/en/how-to-install.md`](docs/en/how-to-install.md) — Step-by-step installation guide for claude.ai, Cowork, and Claude Code (PT-BR: [`docs/como-instalar.md`](docs/como-instalar.md)).
 - [`LICENSE`](LICENSE) — MIT License.
 
-## License
+## License & Credits
 
-The plugin guides are derived from skills published under the **MIT** license by the *doubled* project (version 1.0.0), reorganized by workflow phase.
+- The core plugin guides are derived from skills published under the **MIT** license by the *doubled* project (version 1.0.0), reorganized by workflow phase.
+- The AI text humanization skill ([`skills/humanizar-texto-ia/`](skills/humanizar-texto-ia/)) was incorporated under the **MIT** license from [VVerner — Humanizar texto escrito por IA](https://vverner.com/skills/humanizar-texto-ia/) (based on `blader/humanizer`).
+- The newsroom AI policy skill ([`skills/politica-de-ia-ajor.md`](skills/politica-de-ia-ajor.md)) is based on the *Guia de inteligência artificial para organizações jornalísticas (AJOR, V2)*.

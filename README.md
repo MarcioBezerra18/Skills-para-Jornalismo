@@ -45,6 +45,8 @@ Passo a passo completo em [`docs/como-instalar.md`](docs/como-instalar.md).
 - [`docs/como-instalar.md`](docs/como-instalar.md) — Passo a passo para instalar o plugin no claude.ai, Cowork e Claude Code.
 - [`LICENSE`](LICENSE) — Licença MIT do projeto.
 
-## Licença
+## Licença e Créditos
 
-Os guias do plugin derivam de skills publicadas sob licença **MIT** pelo projeto *doubled* (versão 1.0.0), reorganizadas por fase de trabalho.
+- Os guias principais do plugin derivam de skills publicadas sob licença **MIT** pelo projeto *doubled* (versão 1.0.0), reorganizadas por fase de trabalho.
+- A skill de humanização de textos ([`skills/humanizar-texto-ia/`](skills/humanizar-texto-ia/)) foi incorporada sob licença **MIT** a partir de [VVerner — Humanizar texto escrito por IA](https://vverner.com/skills/humanizar-texto-ia/) (baseada em `blader/humanizer`).
+- A skill de política e uso responsável de IA ([`skills/politica-de-ia-ajor.md`](skills/politica-de-ia-ajor.md)) tem como referência o *Guia de inteligência artificial para organizações jornalísticas (AJOR, V2)*.

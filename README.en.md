@@ -6,7 +6,7 @@
 
 **Stop asking AI to "write an article" and getting generic, unsourced, hallucination-prone copy.**
 
-**Journalism & Newsroom** turns Claude into a **high-precision editorial assistant**, purpose-built for newsroom workflows in Brazilian Portuguese. Instead of acting as an automatic text generator, it works as an **intelligent routing hub** organizing **12 specialized guides across 5 phases** — triggering only the exact methodology needed for each stage of your reporting.
+**Journalism & Newsroom** turns Claude into a **high-precision editorial assistant**, purpose-built for newsroom workflows in Brazilian Portuguese. Instead of acting as an automatic text generator, it works as an **intelligent routing hub** organizing **17 specialized guides across 5 phases** — triggering only the exact methodology needed for each stage of your reporting.
 
 ## Why Use This Plugin in Your Newsroom?
 
@@ -19,12 +19,12 @@
 
 When you install this repository as a marketplace in Claude, **all skills are installed at once** (no need to hunt for or download anything separately):
 
-1. **Core Journalism & Newsroom Skills (5 Phases / 13 Guides):**
-   - **Reporting:** Official Gazette (*Diário Oficial*), FOIA/LAI Request, and Interview Transcription.
+1. **Core Journalism & Newsroom Skills (5 Phases / 17 Guides):**
+   - **Reporting:** Official Gazette (*Diário Oficial*), FOIA/LAI Request, Interview Transcription, **Legislative Reporting (Chamber & Senate)**, and **Judiciary Reporting (DataJud, STF & STJ)**.
    - **Data:** Transparency Portals, IBGE Data, and Electoral Data (TSE).
    - **Verification:** Claim Verification, Source Verification, and Image Verification.
-   - **Writing:** Headline & Standfirst (*Título e linha fina*), Editorial Translation, and **SEO, GEO & AEO** (optimization for search engines, generative AI, and answer engines).
-   - **Ethics & Publishing:** Publication Checklist (LGPD, right of reply, protected sources, and AI transparency).
+   - **Writing & Distribution:** Headline & Standfirst (*Título e linha fina*), Editorial Translation, **SEO, GEO & AEO** (optimization for search engines, generative AI, and answer engines), and **Distribution & Social Media** (newsletter, X/Bluesky, Instagram, and LinkedIn).
+   - **Ethics & Publishing:** Publication Checklist (LGPD, right of reply, protected sources, and AI transparency) and **Newsroom AI Policy & Responsible Use (AJOR)**.
 2. **AI Text Humanization Suite ([`skills/humanizar-texto-ia/`](skills/humanizar-texto-ia/)):**
    - Complete guide to removing AI writing tics in Brazilian Portuguese ([`skills/humanizar-texto-ia.md`](skills/humanizar-texto-ia.md)), complete with an AI-tics dictionary (`references/vicios-ia-pt-br.md`), practical examples, and evals (`evals/`).
 
@@ -38,7 +38,7 @@ Full step-by-step instructions in [`docs/en/how-to-install.md`](docs/en/how-to-i
 ## Repository Structure
 
 - [`jornalismo-redacao.skill`](jornalismo-redacao.skill) — Packaged plugin file ready to install in Claude.
-- [`skills/`](skills/) — The 12 Markdown guides organized by editorial phase (in Portuguese).
+- [`skills/`](skills/) — The 17 Markdown guides organized by editorial phase (in Portuguese).
 - [`docs/en/outlet-context.md`](docs/en/outlet-context.md) — Configuration template for your newsroom's editorial rules (PT-BR: [`contexto-do-veiculo.md`](contexto-do-veiculo.md)).
 - [`docs/en/user-guide.md`](docs/en/user-guide.md) — Full user guide covering phases, chaining workflows, and editorial rules (PT-BR: [`docs/guia-de-uso.md`](docs/guia-de-uso.md)).
 - [`docs/guia-de-uso.pdf`](docs/guia-de-uso.pdf) — PDF version of the user guide (PT-BR).

@@ -20,7 +20,7 @@ O **Jornalismo e Redação** transforma o Claude em um **assistente editorial de
 1. **Apuração:** Diário Oficial, Pedido de LAI e Transcrição de entrevista.
 2. **Dados:** Portais de transparência, Dados do IBGE e Dados eleitorais (TSE).
 3. **Verificação:** Verificação de claim, Verificação de fonte e Verificação de imagem.
-4. **Redação:** Título e linha fina, Tradução editorial e **SEO, GEO e AEO** (otimização para buscadores, IA generativa e motores de resposta).
+4. **Redação:** Título e linha fina, Tradução editorial, **SEO, GEO e AEO** (otimização para buscadores, IA generativa e motores de resposta) e **Humanização de texto de IA** (remoção de vícios de linguagem de IA em pt-BR).
 5. **Ética e publicação:** Checklist de publicação (LGPD, direito de resposta, fonte protegida e transparência no uso de IA).
 
 ## Comece em menos de 2 minutos

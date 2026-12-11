@@ -6,7 +6,7 @@
 
 **Pare de pedir para a IA "escrever uma matéria" e receber texto genérico, sem fonte e cheio de alucinações.**
 
-O **Jornalismo e Redação** transforma o Claude em um **assistente editorial de alta precisão**, desenhado especificamente para a rotina das redações em português do Brasil. Em vez de um gerador automático de textos, ele funciona como uma **central inteligente de roteamento** que organiza **12 guias especializados em 5 fases** — acionando apenas a metodologia certa para cada etapa da sua apuração.
+O **Jornalismo e Redação** transforma o Claude em um **assistente editorial de alta precisão**, desenhado especificamente para a rotina das redações em português do Brasil. Em vez de um gerador automático de textos, ele funciona como uma **central inteligente de roteamento** que organiza **17 guias especializados em 5 fases** — acionando apenas a metodologia certa para cada etapa da sua apuração.
 
 ## Por que usar este plugin na sua redação?
 
@@ -19,12 +19,12 @@ O **Jornalismo e Redação** transforma o Claude em um **assistente editorial de
 
 Ao instalar este repositório como marketplace no Claude, **todas as habilidades são instaladas de uma vez** (sem precisar descobrir ou baixar nada separado):
 
-1. **Skills Principais de Jornalismo e Redação (5 Fases / 13 Guias):**
-   - **Apuração:** Diário Oficial, Pedido de LAI e Transcrição de entrevista.
+1. **Skills Principais de Jornalismo e Redação (5 Fases / 17 Guias):**
+   - **Apuração:** Diário Oficial, Pedido de LAI, Transcrição de entrevista, **Jornalismo Legislativo (Câmara e Senado)** e **Jornalismo Judiciário (DataJud, STF e STJ)**.
    - **Dados:** Portais de transparência, Dados do IBGE e Dados eleitorais (TSE).
    - **Verificação:** Verificação de claim, Verificação de fonte e Verificação de imagem.
-   - **Redação:** Título e linha fina, Tradução editorial e **SEO, GEO e AEO** (otimização para buscadores, IA generativa e motores de resposta).
-   - **Ética e publicação:** Checklist de publicação (LGPD, direito de resposta, fonte protegida e transparência no uso de IA).
+   - **Redação e Distribuição:** Título e linha fina, Tradução editorial, **SEO, GEO e AEO** (otimização para buscadores, IA generativa e motores de resposta) e **Distribuição e Redes Sociais** (newsletter, X/Bluesky, Instagram e LinkedIn).
+   - **Ética e publicação:** Checklist de publicação (LGPD, direito de resposta, fonte protegida e transparência no uso de IA) e **Política e Uso Responsável de IA (AJOR)**.
 2. **Grupo de Humanização de Textos de IA ([`skills/humanizar-texto-ia/`](skills/humanizar-texto-ia/)):**
    - Guia completo para remover vícios de linguagem de IA em português do Brasil ([`skills/humanizar-texto-ia.md`](skills/humanizar-texto-ia.md)), acompanhado de dicionário de vícios (`references/vicios-ia-pt-br.md`), exemplos práticos e testes (`evals/`).
 
